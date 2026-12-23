@@ -35,6 +35,8 @@
   started from a nested shell is found. Jobs with redirected input or output are skipped, and
   serial devices on the command line are saved as their `/dev/serial/by-id/` link. With the new
   setting `RESUME_SUDO=1` (default 0, off), `sudo <program>` is matched by `<program>`.
+- New settings `HOOK_POST_SAVE`, `HOOK_PRE_RESTORE` and `HOOK_POST_RESTORE`: command lines run by
+  bash with the snapshot's path as `$1`.
 
 ## 0.2.0 — 2026-10-09
 

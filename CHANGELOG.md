@@ -16,6 +16,8 @@
   Ubuntu 26.04 can pair the milliseconds with the previous second, so names did not always sort by
   age (and `test-auto-restore.sh` failed intermittently). This needs bash 5.0, so the package now
   depends on `bash (>= 5.0)`.
+- `enable` and `status` accept a degraded systemd user manager (one failed unit anywhere); they used
+  to report "no systemd user session" and skip the timer.
 
 ## 0.2.0 — 2026-10-09
 
